@@ -1,53 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sustainable Living Tips - EcoAware</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <style>
-        .checklist {
-            list-style: none; /* Removing default bullets */
-            padding-left: 0;
-        }
-        .checklist li {
-            padding: 10px;
-            margin-bottom: 10px;
-            background-color: #e5f5e5;
-            border-left: 5px solid #2b6a4a;
-            font-size: 1.1rem;
-            display: flex;
-            align-items: center;
-        }
-        .checklist li::before {
-            content: "✅";
-            margin-right: 15px;
-            font-size: 1.2rem;
-        }
-        .checklist input[type='checkbox'] {
-            margin-left: auto; /* Push checkbox to the end */
-            transform: scale(1.5);
-            cursor: pointer;
-        }
-    </style>
-</head>
-<body>
-    <header class="navbar">
-        <div class="logo">EcoAware 🌿</div>
-        <nav>
-            <ul>
-                <li><a href="index.php">Home</a></li>
-                <li><a href="issues.php">Issues</a></li>
-                <li><a href="initiatives.php">Initiatives</a></li>
-                <li><a href="tips.php">Tips</a></li>
-                <li><a href="aqi.php">AQI Tracker</a></li>
-                <li><a href="events.php">Events</a></li>
-                <li><a href="resources.php">Resources</a></li>
-                <li><a href="contact.php">Contact</a></li>
-                <li><a href="donate.php" class="btn-donate">Donate</a></li>
-            </ul>
-        </nav>
-    </header>
+<?php include 'header.php'; ?>
+<style>
+    .checklist {
+        list-style: none;
+        padding-left: 0;
+    }
+    .checklist li {
+        padding: 10px;
+        margin-bottom: 10px;
+        background-color: #e5f5e5;
+        border-left: 5px solid #2b6a4a;
+        font-size: 1.1rem;
+        display: flex;
+        align-items: center;
+    }
+    .checklist li::before {
+        content: "✅";
+        margin-right: 15px;
+        font-size: 1.2rem;
+    }
+    .checklist input[type='checkbox'] {
+        margin-left: auto;
+        transform: scale(1.5);
+        cursor: pointer;
+    }
+</style>
 
     <div class="container">
         <h2>Sustainable Living Tips</h2>
@@ -67,8 +43,4 @@
         </ul>
     </div>
 
-    <footer>
-        <p>&copy; 2026 EcoAware Platform. All rights reserved.</p>
-    </footer>
-</body>
-</html>
+<?php include 'footer.php'; ?>

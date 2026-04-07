@@ -41,6 +41,25 @@ $sql = "CREATE TABLE IF NOT EXISTS events (
     event_date DATE NOT NULL,
     location VARCHAR(100) NOT NULL,
     description TEXT NOT NULL,
+    is_in_person TINYINT(1) DEFAULT 0,
+    min_people INT DEFAULT 0,
+    status ENUM('pending', 'approved', 'rejected') DEFAULT 'pending',
+    keywords TEXT,
+    proposed_by INT(6) UNSIGNED,
+    reg_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+)";
+$conn->query($sql);
+// Create table for 'members' (Join Us Form)
+$sql = "CREATE TABLE IF NOT EXISTS members (
+    id INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    fullname VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    dob DATE NOT NULL,
+    age INT GENERATED ALWAYS AS (TIMESTAMPDIFF(YEAR, dob, CURDATE())) VIRTUAL,
+    country VARCHAR(100) NOT NULL,
+    state VARCHAR(100),
+    issues TEXT,
     reg_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 )";
 $conn->query($sql);

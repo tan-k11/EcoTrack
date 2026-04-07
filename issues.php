@@ -39,32 +39,16 @@
     </style>
 </head>
 <body>
-    <header class="navbar">
-        <div class="logo">EcoAware 🌿</div>
-        <nav>
-            <ul>
-                <li><a href="index.php">Home</a></li>
-                <li><a href="issues.php">Issues</a></li>
-                <li><a href="initiatives.php">Initiatives</a></li>
-                <li><a href="tips.php">Tips</a></li>
-                <li><a href="aqi.php">AQI Tracker</a></li>
-                <li><a href="events.php">Events</a></li>
-                <li><a href="resources.php">Resources</a></li>
-                <li><a href="contact.php">Contact</a></li>
-                <li><a href="donate.php" class="btn-donate">Donate</a></li>
-            </ul>
-        </nav>
-    </header>
+<?php include 'header.php'; ?>
 
     <div class="container">
         <h2 style="text-align:center;">Major Environmental Issues</h2>
         <p style="text-align:center; margin-bottom: 2rem;">Understanding the core problems facing our planet today.</p>
 
-        <!-- Climate Change -->
         <div class="issue-section">
-            <img src="https://images.unsplash.com/photo-1549487922-383bc1c277bd?auto=format&fit=crop&w=600&q=80" alt="Climate Change">
+            <img src="images/climate_change.jpg" alt="Climate Change">
             <div class="issue-text">
-                <h3>🌍 Climate Change</h3>
+                <h3>Climate Change</h3>
                 <p>Global temperatures are rising due to greenhouse gas emissions. This leads to melting ice caps, extreme weather events, and rising sea levels which threaten coastal communities.</p>
             </div>
         </div>
@@ -73,7 +57,7 @@
         <div class="issue-section">
             <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=600&q=80" alt="Pollution">
             <div class="issue-text">
-                <h3>🏭 Pollution</h3>
+                <h3>Pollution</h3>
                 <p>Air, water, and soil pollution are major concerns. Plastic waste in oceans harms marine life, while industrial emissions pollute the air we breathe, presenting severe health risks.</p>
             </div>
         </div>
@@ -82,7 +66,7 @@
         <div class="issue-section">
             <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=600&q=80" alt="Deforestation">
             <div class="issue-text">
-                <h3>🪓 Deforestation</h3>
+                <h3>Deforestation</h3>
                 <p>Forests act as the lungs of the earth. However, widespread logging and clearing for agriculture destroy habitats, reduce biodiversity, and accelerate climate change.</p>
             </div>
         </div>
@@ -91,15 +75,14 @@
         <h3 style="text-align:center; margin-top:2rem;">Educational Video</h3>
         <p style="text-align:center;">Watch this short video to learn more about environmental conservation.</p>
         <div style="text-align:center; margin-top:1rem;">
-            <video width="80%" controls style="border-radius: 8px;">
-                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
-                Your browser does not support HTML video.
-            </video>
+            <iframe width="80%" height="450" 
+                    src="https://www.youtube.com/embed/wbR-5mHI6bo" 
+                    title="Kurzgesagt - Global Warming" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen 
+                    style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);"></iframe>
         </div>
     </div>
 
-    <footer>
-        <p>&copy; 2026 EcoAware Platform. All rights reserved.</p>
-    </footer>
-</body>
-</html>
+<?php include 'footer.php'; ?>
